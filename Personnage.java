@@ -9,3 +9,4 @@ public class Personnage {
     int nbmed;
     
 }
+pp
